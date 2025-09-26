@@ -1,0 +1,1 @@
+Shamata Hospital Management System is supposed  to automate hospital operations, improve efficiency, and ensure smooth communication across departments. The system should manage patient records, doctor schedules, billing, pharmacy, laboratory tests, and staff details in an integrated, secure, and user-friendly way. 
